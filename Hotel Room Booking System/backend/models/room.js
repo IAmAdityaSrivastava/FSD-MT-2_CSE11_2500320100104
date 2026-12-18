@@ -1,6 +1,7 @@
 import mongoose from 'mongoose';
 
 const roomSchema=new mongoose.Schema({
+    id: Number,
     roomNumber: String,
     roomType: String,
     pricePerNight: Number,
